@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Subtube</title>
+<style>
+*{box-sizing:border-box}
+body{width:358px;margin:0;padding:19px 20px 21px;color:#192425;background:#fafbf8;font:14px/1.45 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;color:#236354;letter-spacing:.035em}
+h1{font-size:18px;line-height:1.28;margin:15px 0 7px;overflow-wrap:anywhere}
+p{margin:0;color:#52605f}
+footer{display:flex;gap:8px;margin-top:16px}
+a,button{display:inline-block;font:600 13px system-ui;border:1px solid #c1cfca;border-radius:8px;color:#204e45;background:white;padding:10px 14px;text-decoration:none;cursor:pointer}
+a:first-child,button{flex:auto;text-align:center;background:#145c4e;border-color:#145c4e;color:white}
+a:hover,button:hover{filter:brightness(.93)}
+[hidden]{display:none}
+</style>
+<script src="read.js" defer></script>
+<script src="popup.js" defer></script>
+</head>
+<body>
+<header><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h15M2 9h8M2 14h5M15 9v8m-3-3 3 3 3-3"/></svg>Subtube</header>
+<h1>Reading this video…</h1>
+<p role="status">Keep this window open while YouTube loads captions.</p>
+<footer hidden><a id="srt" title="Cue end times are estimated">Save SRT</a><a id="md">Markdown</a><a id="json">JSON</a><button hidden>Try again</button></footer>
+</body></html>

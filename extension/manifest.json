@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Subtube",
+  "description": "Download YouTube subtitles as SRT, Markdown, or JSON from the current video.",
+  "version": "0.1.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Subtube",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}

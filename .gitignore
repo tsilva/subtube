@@ -1,0 +1,9 @@
+/.local/
+/INBOX.md
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
